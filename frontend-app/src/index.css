@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+font-family: 'Tajawal', sans-serif;
+
+
+  text-align: center;
+
+  font-weight: bold;
+}
+
+*{
+  font-weight: bold;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+
+.lang-ar h2,
+.lang-ar p {
+    text-align: right;
+}
+
